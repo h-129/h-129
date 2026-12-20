@@ -1,0 +1,48 @@
+<svg width="760" height="440" viewBox="0 0 760 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="0.5" y="0.5" width="759" height="439" rx="12" fill="#0d1117" stroke="#30363d" />
+
+  
+  <path d="M1 12C1 5.92487 5.92487 1 12 1H748C754.075 1 759 5.92487 759 12V40H1V12Z" fill="#161b22" />
+  <line x1="1" y1="40" x2="759" y2="40" stroke="#30363d" />
+
+  
+  <circle cx="24" cy="20" r="6" fill="#ff5f56" />
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e" />
+  <circle cx="64" cy="20" r="6" fill="#27c93f" />
+
+  
+  <text x="380" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e" text-anchor="middle">yezhulingmeng@github — zsh — ~</text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, sans-serif" font-size="14" xml:space="preserve">
+    
+    <text x="32" y="78" fill="#3fb950" font-weight="bold">&gt;</text>
+    <text x="50" y="78" fill="#f0f6fc" font-weight="bold">whoami</text>
+    <text x="32" y="106" fill="#c9d1d9">你好，我是 野猪凌梦 🐗 一只刚在新手村学会写 Hello World 的菜鸟</text>
+    <text x="32" y="132" fill="#8b949e">平时靠搜索引擎和 AI 续命，偶尔也能自己写出不报错的代码</text>
+
+    
+    <text x="32" y="174" fill="#3fb950" font-weight="bold">&gt;</text>
+    <text x="50" y="174" fill="#f0f6fc" font-weight="bold">cat status.log</text>
+
+    <text x="32" y="202" fill="#c9d1d9">[技能点]</text>
+    <text x="118" y="202" fill="#c9d1d9">Java / Spring Boot / Vue 3 / HarmonyOS (努力点亮中...)</text>
+
+    <text x="32" y="228" fill="#c9d1d9">[当前任务]</text>
+    <text x="118" y="228" fill="#c9d1d9">多写点能跑的 Demo，少踩点自己挖的坑</text>
+
+    <text x="32" y="254" fill="#c9d1d9">[终极梦想]</text>
+    <text x="118" y="254" fill="#c9d1d9">写代码一次过、发际线原地不动、早日走出新手村</text>
+
+    
+    <text x="32" y="296" fill="#3fb950" font-weight="bold">&gt;</text>
+    <text x="50" y="296" fill="#f0f6fc" font-weight="bold">echo $MOTTO</text>
+    <text x="32" y="324" fill="#58a6ff">"代码能跑就行，不要动它；如果动了，就说是需求变了。"</text>
+
+    
+    <text x="32" y="366" fill="#3fb950" font-weight="bold">&gt;</text>
+    <text x="50" y="366" fill="#f0f6fc" font-weight="bold">cat contact.txt</text>
+    <text x="32" y="394" fill="#8b949e">Email: hxsy129@gmail.com  //  欢迎大佬指点，也欢迎一起摸鱼 ☕</text>
+  </g>
+</svg>
